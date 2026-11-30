@@ -1,0 +1,37 @@
+
+==== Metroid: Zero Mission PC crash, Sun Nov 29 16:41:59 2026
+Version: Metroid: Zero Mission (Europe)
+Frame 1201 (20.1 s), game mode 3/2, area 0, room 0, demo state 0
+Exception 0xc0000005 at 00007FFB785F2450 (reading address FFFFFFFFFFFFFFFF)
+Stack:
+  #0  mzm_eu.dll+0xa2450 TextDrawMessageCharacter+0x2e0
+  #1  mzm_eu.dll+0xa328c TextProcessCurrentMessage+0x1cc
+  #2  mzm_eu.dll+0x2d7b0 FileScreenProcessText+0x140
+  #3  mzm_eu.dll+0x2c9fe FileSelectUpdateSubMenu+0x244e
+  #4  mzm_eu.dll+0x28d13 FileSelectMenuHandler+0x223
+  #5  mzm_eu.dll+0x15cf agbmain+0x1ff
+  #6  mzm_eu.dll+0xaf0fb PcGameRun+0xcb
+  #7  mzm.exe+0x19d8 (launcher)
+  #8  mzm.exe+0x7076 (launcher)
+  #9  mzm.exe+0x6608 (launcher)
+  #10 mzm.exe+0x1303 (launcher)
+  #11 mzm.exe+0x1156 (launcher)
+  #12 KERNEL32.DLL+0x2dda7 
+  #13 ntdll.dll+0xc9c6c 
+
+==== Metroid: Zero Mission PC crash, Sun Nov 29 21:53:24 2026
+Version: Metroid: Zero Mission (Europe)
+Frame 5431 (90.9 s), game mode 4/2, area 0, room 4, demo state 0
+Exception 0xc0000005 at 00007FFB6AC02872 (reading address 0000000000000000)
+Stack:
+  #0  mzm_eu.dll+0x2872 UpdateMusic+0x212
+  #1  mzm_eu.dll+0xb0d27 UpdateAudio+0xa7
+  #2  mzm_eu.dll+0x144a agbmain+0x7a
+  #3  mzm_eu.dll+0xb057f PcGameRun+0xef
+  #4  mzm.exe+0x1a90 (launcher)
+  #5  mzm.exe+0x7156 (launcher)
+  #6  mzm.exe+0x66e8 (launcher)
+  #7  mzm.exe+0x1303 (launcher)
+  #8  mzm.exe+0x1156 (launcher)
+  #9  KERNEL32.DLL+0x2dda7 
+  #10 ntdll.dll+0xc9c6c 
